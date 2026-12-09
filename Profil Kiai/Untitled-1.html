@@ -1,0 +1,1115 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KH. Ahmad Imam Mawardi | Jejak Sang Kiai</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --green: #123d32;
+  --green2: #1b5947;
+  --gold: #c9a45c;
+  --cream: #f7f4eb;
+  --dark: #17251f;
+  --white: #fffefa;
+  --muted: #777e74;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--cream);
+  color: var(--dark);
+  overflow-x: hidden;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* NAVBAR */
+
+header {
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  background: rgba(18,61,50,.96);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(201,164,92,.25);
+}
+
+.navbar {
+  max-width: 1200px;
+  margin: auto;
+  padding: 18px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: var(--white);
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: var(--gold);
+}
+
+.nav-links {
+  display: flex;
+  gap: 28px;
+  list-style: none;
+}
+
+.nav-links a {
+  color: #eee9dd;
+  font-size: 13px;
+  transition: .3s;
+}
+
+.nav-links a:hover {
+  color: var(--gold);
+}
+
+.menu-btn {
+  display: none;
+  color: white;
+  font-size: 25px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 760px;
+  padding: 145px 8% 80px;
+  background:
+    radial-gradient(circle at 85% 30%, #28634d 0, transparent 35%),
+    linear-gradient(120deg, #102f28, #174b3b 75%, #12382e);
+  color: white;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: "۞";
+  position: absolute;
+  font-size: 520px;
+  color: rgba(255,255,255,.035);
+  right: -50px;
+  top: 30px;
+}
+
+.hero-content {
+  max-width: 1200px;
+  margin: auto;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1.2fr .8fr;
+  align-items: center;
+  gap: 60px;
+  position: relative;
+  z-index: 2;
+}
+
+.eyebrow {
+  color: var(--gold);
+  letter-spacing: 4px;
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-bottom: 24px;
+}
+
+.hero h1 {
+  font-size: clamp(43px, 5.5vw, 72px);
+  line-height: 1.15;
+  margin-bottom: 24px;
+}
+
+.hero h1 span {
+  color: var(--gold);
+}
+
+.hero-desc {
+  max-width: 570px;
+  color: #d6e1d9;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 35px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 14px 25px;
+  border-radius: 3px;
+  font-size: 13px;
+  font-weight: bold;
+  transition: .3s;
+}
+
+.btn-gold {
+  background: var(--gold);
+  color: #142f27;
+}
+
+.btn-gold:hover {
+  background: #e1c17e;
+  transform: translateY(-3px);
+}
+
+.btn-outline {
+  border: 1px solid rgba(255,255,255,.5);
+  color: white;
+}
+
+.btn-outline:hover {
+  background: white;
+  color: var(--green);
+}
+
+/* HERO PHOTO */
+
+.hero-photo {
+  display: flex;
+  justify-content: center;
+  position: relative;
+}
+
+.photo-frame {
+  width: 340px;
+  height: 440px;
+  padding: 12px;
+  border: 1px solid var(--gold);
+  position: relative;
+  z-index: 1;
+}
+
+.photo-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.photo-caption {
+  position: absolute;
+  bottom: -20px;
+  right: -30px;
+  background: var(--gold);
+  color: var(--green);
+  padding: 15px 24px;
+  font-family: 'Playfair Display', serif;
+  font-size: 16px;
+}
+
+/* SECTION GENERAL */
+
+section {
+  padding: 100px 8%;
+}
+
+.section-label {
+  color: #a48345;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+}
+
+.section-title {
+  font-size: clamp(32px, 4vw, 46px);
+  color: var(--green);
+  line-height: 1.25;
+  margin-bottom: 25px;
+}
+
+.section-desc {
+  color: var(--muted);
+  line-height: 1.9;
+  font-size: 14px;
+}
+
+/* PROFILE */
+
+.profile {
+  background: var(--white);
+}
+
+.profile-container {
+  max-width: 1150px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: .9fr 1.1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.profile-art {
+  background: var(--green);
+  padding: 50px 35px;
+  color: white;
+  position: relative;
+}
+
+.profile-art::after {
+  content: "۞";
+  position: absolute;
+  right: 15px;
+  bottom: 0;
+  font-size: 150px;
+  color: rgba(255,255,255,.07);
+}
+
+.profile-art h3 {
+  font-size: 30px;
+  color: var(--gold);
+  margin-bottom: 20px;
+}
+
+.profile-art p {
+  line-height: 1.9;
+  font-size: 14px;
+  color: #e0e8e1;
+}
+
+.profile-text p {
+  font-size: 14px;
+  line-height: 2;
+  color: #656e67;
+  margin-bottom: 18px;
+}
+
+.profile-info {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.info-item {
+  padding: 17px;
+  border-left: 3px solid var(--gold);
+  background: var(--cream);
+}
+
+.info-item small {
+  display: block;
+  color: var(--muted);
+  margin-bottom: 6px;
+  font-size: 11px;
+}
+
+.info-item strong {
+  color: var(--green);
+  font-size: 13px;
+}
+
+/* TIMELINE */
+
+.journey {
+  background: var(--cream);
+}
+
+.center-heading {
+  text-align: center;
+  max-width: 650px;
+  margin: 0 auto 65px;
+}
+
+.timeline {
+  max-width: 850px;
+  margin: auto;
+  position: relative;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: #d8c69f;
+  transform: translateX(-50%);
+}
+
+.timeline-item {
+  width: 50%;
+  padding: 0 45px 50px;
+  position: relative;
+}
+
+.timeline-item:nth-child(odd) {
+  margin-left: 50%;
+}
+
+.timeline-item:nth-child(even) {
+  text-align: right;
+}
+
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  top: 5px;
+  width: 13px;
+  height: 13px;
+  background: var(--gold);
+  border: 4px solid var(--cream);
+  border-radius: 50%;
+  z-index: 2;
+}
+
+.timeline-item:nth-child(odd)::before {
+  left: -8px;
+}
+
+.timeline-item:nth-child(even)::before {
+  right: -7px;
+}
+
+.timeline-year {
+  color: #a48345;
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.timeline-item h3 {
+  font-size: 23px;
+  color: var(--green);
+  margin-bottom: 10px;
+}
+
+.timeline-item p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* DAKWAH */
+
+.dakwah {
+  background: var(--green);
+  color: white;
+}
+
+.dakwah .section-title {
+  color: white;
+}
+
+.dakwah .section-desc {
+  color: #c9d7cf;
+}
+
+.dakwah-container {
+  max-width: 1150px;
+  margin: auto;
+}
+
+.dakwah-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-top: 50px;
+}
+
+.dakwah-card {
+  padding: 35px 27px;
+  background: rgba(255,255,255,.06);
+  border: 1px solid rgba(255,255,255,.13);
+  transition: .3s;
+}
+
+.dakwah-card:hover {
+  transform: translateY(-8px);
+  background: rgba(255,255,255,.11);
+  border-color: var(--gold);
+}
+
+.dakwah-icon {
+  font-size: 35px;
+  margin-bottom: 22px;
+}
+
+.dakwah-card h3 {
+  color: var(--gold);
+  font-size: 23px;
+  margin-bottom: 15px;
+}
+
+.dakwah-card p {
+  font-size: 13px;
+  color: #d3ded6;
+  line-height: 1.9;
+}
+
+/* KARYA */
+
+.karya {
+  background: var(--white);
+}
+
+.karya-container {
+  max-width: 1150px;
+  margin: auto;
+}
+
+.book-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 45px;
+}
+
+.book-card {
+  background: var(--cream);
+  padding: 25px;
+  transition: .3s;
+}
+
+.book-card:hover {
+  transform: translateY(-6px);
+}
+
+.book-cover {
+  height: 230px;
+  background: linear-gradient(145deg, #174c3b, #102d25);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: var(--gold);
+  padding: 20px;
+  text-align: center;
+  border: 5px solid #e4d5b5;
+  outline: 1px solid var(--gold);
+}
+
+.book-cover .ornament {
+  font-size: 35px;
+  margin-bottom: 15px;
+}
+
+.book-cover h3 {
+  font-size: 22px;
+  line-height: 1.5;
+}
+
+.book-cover p {
+  font-size: 10px;
+  margin-top: 12px;
+  color: white;
+}
+
+.book-card h3 {
+  color: var(--green);
+  font-size: 19px;
+  margin: 25px 0 10px;
+}
+
+.book-card p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* LEGACY */
+
+.legacy {
+  background: #eee9dc;
+  text-align: center;
+}
+
+.legacy-inner {
+  max-width: 800px;
+  margin: auto;
+}
+
+.quote-mark {
+  font-family: 'Playfair Display', serif;
+  font-size: 90px;
+  color: var(--gold);
+  line-height: 1;
+}
+
+.legacy h2 {
+  font-size: clamp(30px, 4vw, 45px);
+  color: var(--green);
+  margin-bottom: 25px;
+}
+
+.legacy p {
+  color: #687169;
+  font-size: 15px;
+  line-height: 2;
+}
+
+/* FOOTER */
+
+footer {
+  background: #0b2922;
+  color: white;
+  padding: 55px 8% 25px;
+  text-align: center;
+}
+
+footer h2 {
+  color: var(--gold);
+  font-size: 26px;
+  margin-bottom: 12px;
+}
+
+footer p {
+  color: #b7c5bc;
+  font-size: 12px;
+  line-height: 2;
+}
+
+.footer-line {
+  height: 1px;
+  background: rgba(255,255,255,.15);
+  margin: 30px 0 20px;
+}
+
+/* ANIMATION */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(35px);
+  transition: all .8s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 850px) {
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    background: var(--green);
+    padding: 25px;
+    flex-direction: column;
+    gap: 22px;
+  }
+
+  .nav-links.show {
+    display: flex;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+
+  .hero-content {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 65px;
+  }
+
+  .hero-desc {
+    margin: auto;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .photo-frame {
+    width: 270px;
+    height: 350px;
+  }
+
+  .profile-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .dakwah-grid, .book-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media(max-width: 560px) {
+  section {
+    padding: 75px 6%;
+  }
+
+  .hero {
+    padding: 125px 6% 75px;
+    min-height: auto;
+  }
+
+  .hero h1 {
+    font-size: 43px;
+  }
+
+  .profile-info {
+    grid-template-columns: 1fr;
+  }
+
+  .dakwah-grid, .book-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .timeline::before {
+    left: 8px;
+  }
+
+  .timeline-item,
+  .timeline-item:nth-child(odd) {
+    width: 100%;
+    margin-left: 0;
+    text-align: left;
+    padding: 0 0 45px 35px;
+  }
+
+  .timeline-item:nth-child(even) {
+    text-align: left;
+  }
+
+  .timeline-item:nth-child(odd)::before,
+  .timeline-item:nth-child(even)::before {
+    left: 0;
+    right: auto;
+  }
+
+  .photo-caption {
+    right: -10px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header>
+  <nav class="navbar">
+    <a href="#" class="logo">JEJAK <span>SANG KIAI.</span></a>
+
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#beranda">Beranda</a></li>
+      <li><a href="#profil">Profil</a></li>
+      <li><a href="#perjalanan">Perjalanan</a></li>
+      <li><a href="#dakwah">Dakwah</a></li>
+      <li><a href="#karya">Karya</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="beranda">
+  <div class="hero-content">
+
+    <div class="hero-text reveal">
+      <div class="eyebrow">Sebuah Dokumentasi Perjalanan Ilmu</div>
+
+      <h1>
+        Menelusuri Jejak<br>
+        <span>Sang Kiai.</span>
+      </h1>
+
+      <p class="hero-desc">
+        Mengenal lebih dekat sosok Prof. Dr. KH. Ahmad Imam Mawardi,
+        seorang ulama, akademisi, pendakwah, dan pendiri
+        Pondok Pesantren Kota Alif Laam Miim Surabaya.
+        Sebuah perjalanan tentang ilmu, dakwah, dan pengabdian.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#profil" class="btn btn-gold">JELAJAHI PROFIL →</a>
+        <a href="#perjalanan" class="btn btn-outline">PERJALANAN BELIAU</a>
+      </div>
+    </div>
+
+    <div class="hero-photo reveal">
+      <div class="photo-frame">
+        <img src="kh-ahmad-imam-mawardi.jpg"
+             alt="Prof. Dr. KH. Ahmad Imam Mawardi"
+             onerror="this.style.display='none';this.parentElement.style.background='linear-gradient(145deg,#245c49,#102d25)';">
+      </div>
+      <div class="photo-caption">
+        Prof. Dr. KH. Ahmad Imam Mawardi
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- PROFIL -->
+<section class="profile" id="profil">
+  <div class="profile-container">
+
+    <div class="profile-art reveal">
+      <h3>“Ilmu adalah cahaya yang menerangi kehidupan.”</h3>
+      <p>
+        Jejak seorang ulama tidak hanya diukur dari panjangnya
+        perjalanan hidup, tetapi juga dari seberapa besar manfaat
+        ilmu dan kebaikan yang diwariskan kepada umat.
+      </p>
+    </div>
+
+    <div class="profile-text reveal">
+      <div class="section-label">01 — Mengenal Tokoh</div>
+      <h2 class="section-title">Tentang Sang Kiai</h2>
+
+      <p>
+        Prof. Dr. KH. Ahmad Imam Mawardi, MA merupakan seorang
+        ulama, akademisi, penulis, dan pendakwah asal Sumenep,
+        Madura. Beliau dikenal sebagai sosok yang memadukan
+        tradisi keilmuan pesantren dengan wawasan akademik modern.
+      </p>
+
+      <p>
+        Beliau menempuh pendidikan di lingkungan pesantren,
+        melanjutkan studi di IAIN Sunan Ampel Surabaya,
+        serta meraih gelar magister dari McGill University,
+        Montreal, Kanada. Beliau juga dikenal sebagai Guru Besar
+        bidang Maqasid Syariah di UIN Sunan Ampel Surabaya.
+      </p>
+
+      <p>
+        Salah satu peninggalan penting beliau adalah Pondok
+        Pesantren Kota Alif Laam Miim Surabaya, yang didirikan
+        sebagai tempat masyarakat perkotaan mendalami ilmu agama.
+      </p>
+
+      <div class="profile-info">
+        <div class="info-item">
+          <small>Nama Lengkap</small>
+          <strong>Ahmad Imam Mawardi</strong>
+        </div>
+
+        <div class="info-item">
+          <small>Tempat Kelahiran</small>
+          <strong>Sumenep, Madura</strong>
+        </div>
+
+        <div class="info-item">
+          <small>Bidang Keilmuan</small>
+          <strong>Maqasid Syariah</strong>
+        </div>
+
+        <div class="info-item">
+          <small>Peran Penting</small>
+          <strong>Pendiri PPK Alif Laam Miim</strong>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- PERJALANAN -->
+<section class="journey" id="perjalanan">
+
+  <div class="center-heading reveal">
+    <div class="section-label">02 — Perjalanan Kehidupan</div>
+    <h2 class="section-title">Langkah Panjang Menuntut Ilmu</h2>
+    <p class="section-desc">
+      Perjalanan hidup beliau menggambarkan semangat belajar,
+      memperluas wawasan, dan mengabdikan ilmu untuk masyarakat.
+    </p>
+  </div>
+
+  <div class="timeline">
+
+    <div class="timeline-item reveal">
+      <div class="timeline-year">1970</div>
+      <h3>Awal Kehidupan</h3>
+      <p>
+        Lahir di Sumenep, Madura, pada 20 Agustus 1970.
+        Tumbuh dalam keluarga pesantren yang dekat dengan
+        tradisi keilmuan Islam.
+      </p>
+    </div>
+
+    <div class="timeline-item reveal">
+      <div class="timeline-year">Masa Muda</div>
+      <h3>Pendidikan Pesantren</h3>
+      <p>
+        Menimba ilmu di Pondok Pesantren Salafiyah Syafi'iyah
+        Sukorejo, Situbondo, untuk memperdalam ilmu agama.
+      </p>
+    </div>
+
+    <div class="timeline-item reveal">
+      <div class="timeline-year">Pendidikan Tinggi</div>
+      <h3>IAIN Sunan Ampel</h3>
+      <p>
+        Melanjutkan pendidikan tinggi di IAIN Sunan Ampel
+        Surabaya pada bidang keilmuan Islam dan dakwah.
+      </p>
+    </div>
+
+    <div class="timeline-item reveal">
+      <div class="timeline-year">Pendidikan Lanjutan</div>
+      <h3>McGill University</h3>
+      <p>
+        Melanjutkan studi magister di McGill University,
+        Montreal, Kanada, untuk memperluas cakrawala
+        keilmuan dan pemikiran.
+      </p>
+    </div>
+
+    <div class="timeline-item reveal">
+      <div class="timeline-year">2013</div>
+      <h3>Mendirikan Alif Laam Miim</h3>
+      <p>
+        Mewujudkan cita-cita mendirikan Pondok Pesantren
+        Kota Alif Laam Miim di Kebonsari, Surabaya.
+      </p>
+    </div>
+
+    <div class="timeline-item reveal">
+      <div class="timeline-year">2018</div>
+      <h3>Santri of The Year</h3>
+      <p>
+        Memperoleh penghargaan Santri of The Year 2018
+        dalam bidang dakwah inovatif.
+      </p>
+    </div>
+
+    <div class="timeline-item reveal">
+      <div class="timeline-year">15 Agustus 2021</div>
+      <h3>Warisan Keilmuan</h3>
+      <p>
+        Beliau wafat, meninggalkan warisan ilmu, dakwah,
+        karya, serta pesantren yang terus menjadi bagian
+        dari perjuangan pendidikan Islam.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- DAKWAH -->
+<section class="dakwah" id="dakwah">
+  <div class="dakwah-container">
+
+    <div class="reveal">
+      <div class="section-label">03 — Pengabdian kepada Umat</div>
+      <h2 class="section-title">Dakwah yang Melampaui Batas</h2>
+      <p class="section-desc">
+        Bagi beliau, dakwah bukan sekadar menyampaikan ceramah,
+        tetapi juga menghadirkan ilmu sebagai jawaban atas
+        persoalan kehidupan masyarakat.
+      </p>
+    </div>
+
+    <div class="dakwah-grid">
+
+      <div class="dakwah-card reveal">
+        <div class="dakwah-icon">📖</div>
+        <h3>Pendidikan</h3>
+        <p>
+          Mengabdikan diri sebagai akademisi dan pendidik.
+          Beliau mengajarkan berbagai bidang keilmuan Islam
+          kepada mahasiswa dan para santri.
+        </p>
+      </div>
+
+      <div class="dakwah-card reveal">
+        <div class="dakwah-icon">🕌</div>
+        <h3>Dakwah Masyarakat</h3>
+        <p>
+          Aktif berdakwah dari kampung ke kampung,
+          dari kota ke kota, bahkan hingga ke berbagai
+          negara untuk menyebarkan pesan keislaman.
+        </p>
+      </div>
+
+      <div class="dakwah-card reveal">
+        <div class="dakwah-icon">🌙</div>
+        <h3>Pengajian Tambhana Ate</h3>
+        <p>
+          Mengembangkan majelis pengajian Tambhana Ate
+          sebagai sarana mendekatkan diri kepada Allah
+          dan memperbaiki kehidupan spiritual masyarakat.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- KARYA -->
+<section class="karya" id="karya">
+  <div class="karya-container">
+
+    <div class="reveal">
+      <div class="section-label">04 — Warisan Pemikiran</div>
+      <h2 class="section-title">Jejak dalam Karya dan Tulisan</h2>
+      <p class="section-desc">
+        Selain berdakwah secara langsung, beliau juga
+        menuangkan pemikiran dan nasihat melalui karya tulis.
+      </p>
+    </div>
+
+    <div class="book-grid">
+
+      <div class="book-card reveal">
+        <div class="book-cover">
+          <div class="ornament">۞</div>
+          <h3>Selamat Tinggal Tangisan<br>Selamat Datang Senyuman</h3>
+          <p>KADO PERNIKAHAN UNTUK ANANDA</p>
+        </div>
+        <h3>Selamat Tinggal Tangisan, Selamat Datang Senyuman</h3>
+        <p>
+          Salah satu karya beliau yang berisi nasihat
+          dan pesan kehidupan, khususnya berkaitan
+          dengan kehidupan rumah tangga.
+        </p>
+      </div>
+
+      <div class="book-card reveal">
+        <div class="book-cover">
+          <div class="ornament">۞</div>
+          <h3>Islam Minoritas</h3>
+          <p>PEMIKIRAN DAN KAJIAN ISLAM</p>
+        </div>
+        <h3>Islam Minoritas</h3>
+        <p>
+          Karya yang tercatat dalam perjalanan
+          intelektual beliau dan menggambarkan
+          perhatian terhadap kajian keislaman.
+        </p>
+      </div>
+
+      <div class="book-card reveal">
+        <div class="book-cover">
+          <div class="ornament">۞</div>
+          <h3>Warisan Pemikiran</h3>
+          <p>ILMU • DAKWAH • PENDIDIKAN</p>
+        </div>
+        <h3>Artikel dan Tulisan Dakwah</h3>
+        <p>
+          Selain buku, beliau aktif menulis di berbagai
+          media dan menyampaikan gagasan keislaman
+          melalui tulisan serta media digital.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- LEGACY -->
+<section class="legacy">
+  <div class="legacy-inner reveal">
+    <div class="quote-mark">“</div>
+
+    <h2>Ilmu yang Ditinggalkan,<br>
+    Kebaikan yang Diteruskan.</h2>
+
+    <p>
+      Kehidupan seorang guru tidak berhenti ketika
+      jasadnya telah tiada. Ilmu yang diajarkan,
+      santri yang dididik, dan kebaikan yang ditanamkan
+      akan terus menjadi bagian dari perjalanan generasi
+      berikutnya. Itulah makna warisan seorang ulama.
+    </p>
+
+    <br>
+
+    <p style="color:#a48345;font-weight:bold;">
+      Mengenang Prof. Dr. KH. Ahmad Imam Mawardi
+    </p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <h2>JEJAK SANG KIAI</h2>
+
+  <p>
+    Dokumentasi perjalanan hidup dan perjuangan<br>
+    Prof. Dr. KH. Ahmad Imam Mawardi, MA.
+  </p>
+
+  <div class="footer-line"></div>
+
+  <p>
+    Dibuat sebagai bentuk penghormatan terhadap
+    ilmu, dakwah, dan perjuangan beliau.
+  </p>
+
+  <p style="margin-top:15px;color:#c9a45c;">
+    © 2026 Jejak Sang Kiai. All Rights Reserved.
+  </p>
+</footer>
+
+<script>
+
+// NAVBAR MOBILE
+function toggleMenu() {
+  document.getElementById("navLinks").classList.toggle("show");
+}
+
+// MENUTUP MENU SETELAH KLIK
+document.querySelectorAll(".nav-links a").forEach(link => {
+  link.addEventListener("click", () => {
+    document.getElementById("navLinks").classList.remove("show");
+  });
+});
+
+// ANIMASI SCROLL
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("active");
+    }
+  });
+}, {
+  threshold: 0.12
+});
+
+document.querySelectorAll(".reveal").forEach(element => {
+  observer.observe(element);
+});
+
+</script>
+
+</body>
+</html>
